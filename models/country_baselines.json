@@ -1,0 +1,162 @@
+{
+  "Benin": {
+    "ODA_pct_GNI": 6.8,
+    "FDI_Inflows_pct_GDP": 2.5,
+    "Remittances_pct_GDP": 3.2,
+    "CPIA_Score": 3.62,
+    "Exchange_Rate_LCU_USD": 605.0,
+    "Inflation_pct": 2.3,
+    "External_Debt_pct_GNI": 42.0,
+    "GDP_per_capita_USD": 1210.0
+  },
+  "Burkina Faso": {
+    "ODA_pct_GNI": 8.1,
+    "FDI_Inflows_pct_GDP": 4.2,
+    "Remittances_pct_GDP": 3.7,
+    "CPIA_Score": 3.05,
+    "Exchange_Rate_LCU_USD": 605.0,
+    "Inflation_pct": 5.5,
+    "External_Debt_pct_GNI": 47.0,
+    "GDP_per_capita_USD": 870.0
+  },
+  "Cape Verde": {
+    "ODA_pct_GNI": 3.8,
+    "FDI_Inflows_pct_GDP": 6.5,
+    "Remittances_pct_GDP": 12.8,
+    "CPIA_Score": 3.95,
+    "Exchange_Rate_LCU_USD": 101.6,
+    "Inflation_pct": 3.5,
+    "External_Debt_pct_GNI": 74.0,
+    "GDP_per_capita_USD": 4550.0
+  },
+  "Cote d'Ivoire": {
+    "ODA_pct_GNI": 1.6,
+    "FDI_Inflows_pct_GDP": 2.6,
+    "Remittances_pct_GDP": 0.8,
+    "CPIA_Score": 3.5,
+    "Exchange_Rate_LCU_USD": 605.0,
+    "Inflation_pct": 3.5,
+    "External_Debt_pct_GNI": 43.0,
+    "GDP_per_capita_USD": 2230.0
+  },
+  "Gambia": {
+    "ODA_pct_GNI": 7.2,
+    "FDI_Inflows_pct_GDP": 10.5,
+    "Remittances_pct_GDP": 24.8,
+    "CPIA_Score": 3.48,
+    "Exchange_Rate_LCU_USD": 71.5,
+    "Inflation_pct": 14.0,
+    "External_Debt_pct_GNI": 62.0,
+    "GDP_per_capita_USD": 695.0
+  },
+  "Ghana": {
+    "ODA_pct_GNI": 1.6,
+    "FDI_Inflows_pct_GDP": 4.8,
+    "Remittances_pct_GDP": 6.3,
+    "CPIA_Score": 3.65,
+    "Exchange_Rate_LCU_USD": 14.3,
+    "Inflation_pct": 21.0,
+    "External_Debt_pct_GNI": 52.0,
+    "GDP_per_capita_USD": 2350.0
+  },
+  "Guinea": {
+    "ODA_pct_GNI": 2.5,
+    "FDI_Inflows_pct_GDP": 8.9,
+    "Remittances_pct_GDP": 0.9,
+    "CPIA_Score": 2.9,
+    "Exchange_Rate_LCU_USD": 8700.0,
+    "Inflation_pct": 7.4,
+    "External_Debt_pct_GNI": 22.0,
+    "GDP_per_capita_USD": 1225.0
+  },
+  "Guinea-Bissau": {
+    "ODA_pct_GNI": 7.1,
+    "FDI_Inflows_pct_GDP": 3.1,
+    "Remittances_pct_GDP": 7.3,
+    "CPIA_Score": 2.9,
+    "Exchange_Rate_LCU_USD": 605.0,
+    "Inflation_pct": 3.9,
+    "External_Debt_pct_GNI": 52.0,
+    "GDP_per_capita_USD": 360.0
+  },
+  "Liberia": {
+    "ODA_pct_GNI": 13.7,
+    "FDI_Inflows_pct_GDP": 9.9,
+    "Remittances_pct_GDP": 21.3,
+    "CPIA_Score": 3.06,
+    "Exchange_Rate_LCU_USD": 191.3,
+    "Inflation_pct": 8.2,
+    "External_Debt_pct_GNI": 50.5,
+    "GDP_per_capita_USD": 852.0
+  },
+  "Mali": {
+    "ODA_pct_GNI": 7.4,
+    "FDI_Inflows_pct_GDP": 3.0,
+    "Remittances_pct_GDP": 5.6,
+    "CPIA_Score": 2.7,
+    "Exchange_Rate_LCU_USD": 605.0,
+    "Inflation_pct": 3.3,
+    "External_Debt_pct_GNI": 44.0,
+    "GDP_per_capita_USD": 910.0
+  },
+  "Mauritania": {
+    "ODA_pct_GNI": 4.1,
+    "FDI_Inflows_pct_GDP": 7.5,
+    "Remittances_pct_GDP": 2.0,
+    "CPIA_Score": 3.08,
+    "Exchange_Rate_LCU_USD": 39.5,
+    "Inflation_pct": 4.3,
+    "External_Debt_pct_GNI": 56.0,
+    "GDP_per_capita_USD": 2050.0
+  },
+  "Niger": {
+    "ODA_pct_GNI": 9.1,
+    "FDI_Inflows_pct_GDP": 9.0,
+    "Remittances_pct_GDP": 3.5,
+    "CPIA_Score": 2.85,
+    "Exchange_Rate_LCU_USD": 605.0,
+    "Inflation_pct": 14.0,
+    "External_Debt_pct_GNI": 52.0,
+    "GDP_per_capita_USD": 415.0
+  },
+  "Nigeria": {
+    "ODA_pct_GNI": 0.2,
+    "FDI_Inflows_pct_GDP": 0.8,
+    "Remittances_pct_GDP": 5.8,
+    "CPIA_Score": 3.15,
+    "Exchange_Rate_LCU_USD": 1350.0,
+    "Inflation_pct": 33.2,
+    "External_Debt_pct_GNI": 21.0,
+    "GDP_per_capita_USD": 1750.0
+  },
+  "Senegal": {
+    "ODA_pct_GNI": 5.0,
+    "FDI_Inflows_pct_GDP": 4.8,
+    "Remittances_pct_GDP": 10.0,
+    "CPIA_Score": 3.8,
+    "Exchange_Rate_LCU_USD": 605.0,
+    "Inflation_pct": 4.8,
+    "External_Debt_pct_GNI": 68.0,
+    "GDP_per_capita_USD": 1850.0
+  },
+  "Sierra Leone": {
+    "ODA_pct_GNI": 5.9,
+    "FDI_Inflows_pct_GDP": 5.4,
+    "Remittances_pct_GDP": 5.0,
+    "CPIA_Score": 3.1,
+    "Exchange_Rate_LCU_USD": 23500.0,
+    "Inflation_pct": 26.0,
+    "External_Debt_pct_GNI": 58.0,
+    "GDP_per_capita_USD": 395.0
+  },
+  "Togo": {
+    "ODA_pct_GNI": 5.9,
+    "FDI_Inflows_pct_GDP": 5.2,
+    "Remittances_pct_GDP": 10.6,
+    "CPIA_Score": 3.3,
+    "Exchange_Rate_LCU_USD": 605.0,
+    "Inflation_pct": 4.2,
+    "External_Debt_pct_GNI": 60.0,
+    "GDP_per_capita_USD": 870.0
+  }
+}
