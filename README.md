@@ -12,7 +12,7 @@ annual GDP growth for all 16 ECOWAS West African economies. The application make
 growth forecasting accessible to non-technical policymakers through plain-language explanations,
 real-time SHAP interpretability, and historical comparison charts.
 
-**Headline result:** 91.8% directional accuracy — the model correctly predicts whether GDP growth
+**Headline result:** 92.1% directional accuracy — the model correctly predicts whether GDP growth
 will be positive or negative in 9 out of 10 cross-validated observations.
 
 ---
@@ -97,7 +97,7 @@ streamlit_app/
 | Model | RMSE (pp) | R² | Directional Accuracy |
 |-------|-----------|-----|---------------------|
 | Baseline (mean) | 4.012 | — | — |
-| **Ridge Regression ★** | **3.760** | **0.093** | **91.8%** |
+| **Ridge Regression ★** | **3.760** | **0.093** | **92.1%** |
 | Random Forest | 3.944 | 0.014 | — |
 | Gradient Boosting | 3.943 | −0.000 | — |
 
